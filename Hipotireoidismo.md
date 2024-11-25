@@ -77,3 +77,20 @@ O hipotireoidismo pode interferir tanto na gravidez natural quando na tentativa
  realizar a reposição hormonal para auxiliar na receptividade endometrial.
  Assim, ao transferir os embriões, o endométrio vai estar mais preparado
  para que ocorra a implantação (fixação) embrionária.
+
+<h3>4. Fatores de Risco e Prevenção</h3>
+
+<h4>4.1. Fatores de Risco:</h4>
+- Genética: Histórico familiar de doenças tireoidianas pode aumentar o risco.<br>
+- Sexo e Idade: Mulheres e pessoas acima de 60 anos têm maior probabilidade de desenvolver hipotireoidismo.<br>
+- Doenças Autoimunes: Condições como a doença de Hashimoto, onde o sistema imunológico ataca a glândula tireoide, são associadas ao hipotireoidismo.<br>
+- Tratamentos Anteriores: Uso de radiação na cabeça e pescoço ou tratamento com medicamentos antitireoidianos pode ser um fator de risco.<br>
+- Deficiências Nutricionais: A falta de iodo na dieta é um fator conhecido parao desenvolvimento do hipotireoidismo, embora seja menos comum em países com sal iodado.<br>
+- Distúrbios Hipofisários: Problemas na hipófise podem afetar a produção de hormônios tireoidianos. <br>
+
+<h4>4.2. Prevenção:</h4>
+- Dieta Balanceada: Assegurar ingestão adequada de iodo e selênio. Alimentos como peixe, laticínios e alimentos fortificados com iodo são benéficos.<br>
+- Monitoramento Regular: Para indivíduos com histórico familiar ou sintomas iniciais, testes regulares de função tireoidiana podem ajudar na detecção precoce.<br>
+- Cuidados com Medicamentos: Para aqueles que tomam medicamentos que podem afetar a função tireoidiana, é crucial fazer acompanhamento médico regular.<br>
+- Gerenciamento de Doenças Autoimunes: Tratar adequadamente condições autoimunes pode ajudar a prevenir o desenvolvimento de hipotireoidismo.<br>
+
