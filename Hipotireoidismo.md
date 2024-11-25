@@ -14,5 +14,5 @@ Júlia B. S. Matos (Biologia)
 <p><b>Docente:</b><br>
 Patrícia Letícia Trindade</p>
 
-<p>RIO DE JANEIRO 2024</p>
+<p><b>RIO DE JANEIRO 2024<b></p>
 </div>
