@@ -135,10 +135,10 @@ Qualidade de Vida: O hipotireoidismo pode afetar a qualidade de vida,
 <h3>7. Referências Bibliográficas</h3>
 
   Autora: Dr. Mirela Miranda; Hipotireoidismo: o que é, fatores de risco e
- sintomas; Disponível em: 'www.move.med.com.br', 2024 <br>
+ sintomas; Disponível em: "www.move.med.com.br", 2024 <br>
 
  Autores: Dr. Assumpto Iaconelli, Dr. Marcos Sampaio e o Dr. Selmo Gerber;
- Hipotireoidismo e infertilidade; Disponível em: www.artmedicina.com.br,2024<br>
+ Hipotireoidismo e infertilidade; Disponível em: "www.artmedicina.com.br",2024<br>
 
  CHIOVATO, L.; MAGRI, F.; CARLÉ, A. Hypothyroidism in Context: Where
  We’ve Been
