@@ -32,6 +32,8 @@ da patologia na sociedade<br>
  7. Referências Bibliográficas<br><br>
 </div>
 
+<hr>
+
 <h3>1. Etiologia</h3>
  O hipotireoidismo é um problema na tireoide (glândula que regula a função
  de órgãos importantes como o coração, o cérebro, o fígado e os rins), que se
@@ -62,3 +64,16 @@ respondem aos hormônios tireoidianos, o que leva aos estigmas clássicos de
  acometendo em sua maioria, a pessoa idosa. A prevalência desse agravo
  nestes indivíduos se dá principalmente pela redução do metabolismo orgânico
  sofrido ao longo dos anos.
+
+<h3>3. Relação com a Infertilidade</h3>
+O hipotireoidismo pode interferir tanto na gravidez natural quando na tentativa
+ por reprodução assistida. O problema hormonal pode prejudicar a
+ implantação do embrião mesmo durante o tratamento para a infertilidade.
+ Por isso, nesses casos é indicada a fertilização in vitro (FIV), uma técnica
+ de alta complexidade que utiliza métodos capazes de diminuir as chances de
+ falhas de implantação.<br>
+ Na FIV é possível fazer a estimulação dos ovários com o uso de hormônios
+ sintéticos a fim de aumentar os óvulos disponíveis para a fecundação, e
+ realizar a reposição hormonal para auxiliar na receptividade endometrial.
+ Assim, ao transferir os embriões, o endométrio vai estar mais preparado
+ para que ocorra a implantação (fixação) embrionária.
